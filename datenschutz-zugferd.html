@@ -38,14 +38,14 @@
       <p>Das Logo wählen Sie über die Bildauswahl des Systems. Die App erhält keinen Zugriff auf Ihre übrigen Fotos. Rechnungen öffnen Sie über die Dateiauswahl oder „Öffnen mit“ bzw. „Teilen“ aus anderen Apps.</p>
 
       <h2>4. Optionale KI-Funktion</h2>
-      <p>Sie können der App eigene Zugangsdaten eines KI-Anbieters hinzufügen und Fragen zu einer Rechnung stellen. Ohne eingerichteten Anbieter werden keine Daten gesendet.</p>
+      <p>Sie können der App eigene Zugangsdaten eines KI-Anbieters hinzufügen und Fragen zu einer Rechnung stellen. Ohne eingerichteten Anbieter werden keine Daten gesendet. Vor der ersten Anfrage bittet die App Sie einmalig ausdrücklich um Ihre Einwilligung in die Übermittlung.</p>
       <ul>
         <li><strong>Anbieter:</strong> Sie wählen selbst zwischen OpenAI, Google Gemini, Anthropic, Mistral, OpenRouter, Langdock oder einem eigenen, OpenAI-kompatiblen Dienst (frei eingegebene Adresse). Sie nutzen dabei Ihr eigenes Konto und Ihren eigenen API-Schlüssel beim jeweiligen Anbieter.</li>
         <li><strong>Was gesendet wird:</strong> Wenn Sie eine Frage stellen, sendet die App die <strong>vollständigen XML-Daten der ausgewählten Rechnung</strong> zusammen mit Ihrer Frage direkt von Ihrem Gerät an den gewählten Anbieter. Diese Daten können personenbezogene Daten und Finanzdaten enthalten, etwa Namen, Anschriften, Steuer-IDs, Bankverbindungen und Beträge. PDF-Dateien, Bilder und frühere Fragen werden nicht mitgeschickt.</li>
         <li>Beim Laden der verfügbaren Modelle wird nur Ihr API-Schlüssel an den Anbieter übertragen, keine Rechnungsdaten.</li>
         <li>Die Übertragung erfolgt verschlüsselt (HTTPS), bei einem eigenen Dienst gemäß der von Ihnen eingegebenen Adresse.</li>
         <li><strong>Der Entwickler erhält diese Daten nicht.</strong> Für die Verarbeitung beim Anbieter gelten dessen Bedingungen und Datenschutzbestimmungen. Ob Sie Rechnungsdaten Dritter an einen solchen Dienst übermitteln dürfen, etwa mit einem Auftragsverarbeitungsvertrag mit dem Anbieter, liegt in Ihrer Verantwortung.</li>
-        <li>Ihre API-Schlüssel werden nur auf dem Gerät gespeichert und nicht in die app-eigene Sicherungsdatei aufgenommen. Der Chatverlauf wird nicht gespeichert.</li>
+        <li>Ihre API-Schlüssel werden nur auf dem Gerät gespeichert und weder in die app-eigene Sicherungsdatei noch in die Android-Cloud-Sicherung aufgenommen. Der Chatverlauf wird nicht gespeichert.</li>
       </ul>
 
       <h2>5. Teilen, Exportieren, Drucken, E-Mail</h2>
@@ -54,7 +54,7 @@
       <h2>6. Datensicherung</h2>
       <ul>
         <li><strong>App-eigene Sicherung:</strong> Auf Wunsch, manuell oder als tägliche automatische Sicherung, erstellt die App eine ZIP-Datei mit Datenbank, Anhängen, erstellten Rechnungen, Logo und Einstellungen, ohne KI-Zugangsdaten. Sie wird nur in dem Ordner gespeichert, den Sie auswählen. Synchronisiert ein anderer Dienst diesen Ordner, etwa ein Cloud-Speicher, gelten dessen Bedingungen.</li>
-        <li><strong>Android-Datensicherung:</strong> Wenn Sie die Sicherung von Android nutzen, kann das System Teile der App-Daten verschlüsselt in Ihrem eigenen Google-Konto sichern: Einstellungen einschließlich Firmenprofil und KI-Zugangsdaten, erstellte Rechnungs-PDFs und das Logo. Die Rechnungsdatenbank und importierte Rechnungsdateien sind davon ausgenommen. Bei einer direkten Übertragung auf ein neues Gerät können alle App-Daten übertragen werden. Der Entwickler hat auf diese Sicherungen keinen Zugriff. Die Sicherung können Sie in den Android-Einstellungen abschalten.</li>
+        <li><strong>Android-Datensicherung:</strong> Wenn Sie die Sicherung von Android nutzen, kann das System Teile der App-Daten verschlüsselt in Ihrem eigenen Google-Konto sichern: Einstellungen einschließlich Firmenprofil (mit Bankverbindung und USt-ID), erstellte Rechnungs-PDFs und das Logo. Die Rechnungsdatenbank, importierte Rechnungsdateien und die KI-Zugangsdaten sind davon ausgenommen. Bei einer direkten Übertragung auf ein neues Gerät können alle App-Daten übertragen werden. Der Entwickler hat auf diese Sicherungen keinen Zugriff. Die Sicherung können Sie in den Android-Einstellungen abschalten.</li>
       </ul>
 
       <h2>7. Benachrichtigungen</h2>
@@ -105,14 +105,14 @@
       <p>You choose the logo through the system photo picker. The app gets no access to your other photos. You open invoices through the file picker or "Open with" / "Share" from other apps.</p>
 
       <h2>4. Optional AI feature</h2>
-      <p>You can add your own credentials for an AI provider and ask questions about an invoice. If no provider is set up, no data is sent.</p>
+      <p>You can add your own credentials for an AI provider and ask questions about an invoice. If no provider is set up, no data is sent. Before the first request the app asks once for your explicit consent to the transfer.</p>
       <ul>
         <li><strong>Providers:</strong> you choose between OpenAI, Google Gemini, Anthropic, Mistral, OpenRouter, Langdock or your own OpenAI-compatible service (address entered by you). You use your own account and your own API key with that provider.</li>
         <li><strong>What is sent:</strong> when you ask a question, the app sends the <strong>complete XML data of the selected invoice</strong> together with your question directly from your device to the chosen provider. This data can contain personal and financial data such as names, addresses, tax IDs, bank details and amounts. PDF files, images and earlier questions are not sent.</li>
         <li>Loading the list of available models sends only your API key to the provider, no invoice data.</li>
         <li>Data is transmitted encrypted (HTTPS); for your own service according to the address you entered.</li>
         <li><strong>The developer does not receive this data.</strong> Processing by the provider is governed by its own terms and privacy policy. Whether you may send third-party invoice data to such a service, for example under a data processing agreement with the provider, is your responsibility.</li>
-        <li>Your API keys are stored on the device only and are not included in the app's own backup file. The chat history is not stored.</li>
+        <li>Your API keys are stored on the device only and are not included in the app's own backup file or in the Android cloud backup. The chat history is not stored.</li>
       </ul>
 
       <h2>5. Sharing, export, printing, email</h2>
@@ -121,7 +121,7 @@
       <h2>6. Backups</h2>
       <ul>
         <li><strong>In-app backup:</strong> on request, manually or as an automatic daily backup, the app creates a ZIP file with the database, attachments, created invoices, logo and settings (without AI credentials). It is saved only to the folder you choose. If another service syncs that folder, for example a cloud storage app, its terms apply.</li>
-        <li><strong>Android backup:</strong> if you use Android backup, the system may back up parts of the app data, encrypted, to your own Google account: settings including the company profile and AI credentials, created invoice PDFs and the logo. The invoice database and imported invoice files are excluded. A direct transfer to a new device may copy all app data. The developer has no access to these backups. You can turn backup off in the Android settings.</li>
+        <li><strong>Android backup:</strong> if you use Android backup, the system may back up parts of the app data, encrypted, to your own Google account: settings including the company profile (with bank details and VAT ID), created invoice PDFs and the logo. The invoice database, imported invoice files and the AI credentials are excluded. A direct transfer to a new device may copy all app data. The developer has no access to these backups. You can turn backup off in the Android settings.</li>
       </ul>
 
       <h2>7. Notifications</h2>
